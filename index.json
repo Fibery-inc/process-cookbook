@@ -70,6 +70,24 @@
       "raw": "https://raw.githubusercontent.com/Fibery-inc/process-cookbook/main/recipes/compliance/nis2-compliance.md"
     },
     {
+      "id": "review-insurance-leads-before-outreach",
+      "title": "Review insurance leads before outreach",
+      "summary": "A review queue for U.S. insurance agencies to check lead evidence, contact channels and local time before outreach.",
+      "domain": "compliance",
+      "for": "team",
+      "keywords": [
+        "insurance leads",
+        "outreach review",
+        "do not call",
+        "consent",
+        "calling hours",
+        "lead intake"
+      ],
+      "version": 1,
+      "path": "recipes/compliance/review-insurance-leads-before-outreach.md",
+      "raw": "https://raw.githubusercontent.com/Fibery-inc/process-cookbook/main/recipes/compliance/review-insurance-leads-before-outreach.md"
+    },
+    {
       "id": "soc-2-compliance",
       "title": "SOC 2 compliance",
       "summary": "SOC 2 Type II readiness for a company: controls mapped to the Trust Services Criteria, evidence kept fresh and gaps closed before the audit window.",
